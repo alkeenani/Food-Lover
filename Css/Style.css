@@ -383,6 +383,7 @@ header .container a:hover:after {
 .special-offers .box .old {
   text-decoration: line-through;
   margin-right: 10px;
+  color: var(--main-color);
 }
 
 .special-offers .box .new {
