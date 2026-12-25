@@ -1,118 +1,82 @@
-# 🍽️ Restaurant Landing Page
+# Food Lover
 
-A fully responsive static restaurant landing page built using **HTML5** and **CSS3**.
-This project focuses on creating a real-world, multi-section website with a clean structure,
-modern UI design, reusable components, and smooth CSS interactions — without using JavaScript.
+A responsive restaurant landing page — hero, about, special offers, a priced menu, working hours, food gallery, and contact — built with HTML, CSS, and a small scroll-to-top script.
 
----
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-## 🌍 Live Demo
+**Live demo:** https://foodlover-website.netlify.app/
 
-🔗 **Website URL:**
+![Food Lover hero](docs/screenshot.svg)
 
+## Sections
 
-https://foodlover-website.netlify.app/
+- **Header** — logo and navigation
+- **Home** — full-screen hero with headline and call to action
+- **About** — restaurant story with image
+- **Special Offers** — offer cards with prices
+- **Special Menu** — menu items grouped with prices
+- **Working Hours** — opening times over a background image (breakfast / lunch / dinner / dessert icons)
+- **Food Gallery** — photo gallery grid
+- **Contact** — contact information and form area
+- **Footer** — links and copyright
 
----
+## Features
 
-## ✨ Features
+- Fully responsive design (mobile / tablet / desktop)
+- Flexbox and CSS Grid layouts with CSS variables for colors and spacing
+- Hover effects and transitions on cards, buttons, and gallery images (scale/rotation)
+- Scroll-to-top button that appears after scrolling (`js/main.js`)
+- Reusable components: containers, global headings, buttons, cards
+- Font Awesome icons and the Quicksand typeface
 
-* Fully responsive design (Mobile / Tablet / Desktop)
-* Clean and semantic HTML structure
-* Modern UI layout using Flexbox & CSS Grid
-* CSS Variables for easy customization
-* Smooth hover effects and transitions
-* Organized and scalable CSS architecture
-* Pure HTML & CSS (No JavaScript)
+## Tech stack
 
----
+- **HTML5** — single-page semantic structure (`index.html`)
+- **CSS3** — custom stylesheet (`Css/Style.css`) with variables, Flexbox/Grid, and media queries; `normalize.css` reset
+- **Vanilla JavaScript** — scroll-to-top button (`js/main.js`)
+- **Font Awesome** and **Google Fonts (Quicksand)**
 
-## 🧱 Website Sections
+## Getting started
 
-* Header & Navigation
-* Hero Section
-* About Us
-* Special Offers
-* Special Menu
-* Working Hours
-* Food Gallery
-* Contact Section
-* Footer
+No build step or dependencies:
 
----
-
-## 🎨 CSS Highlights
-
-* CSS Variables for colors, spacing, and transitions
-* Flexbox & CSS Grid layouts
-* Media Queries for full responsiveness
-* Hover effects and transitions
-* Reusable components such as:
-
-  * Containers
-  * Global headings
-  * Buttons
-  * Cards
-
----
-
-## 🎞 Animations & Effects
-
-* Hover transitions on buttons and links
-* Image hover effects (scale & rotation)
-* Smooth color and background transitions
-
-All effects are implemented using pure CSS.
-
----
-
-## 🛠 Technologies Used
-
-* HTML5
-* CSS3
-* Google Fonts (Quicksand)
-* Font Awesome
-
----
-
-## 📂 Project Structure
-
-```
-project-folder/
-│
-├── index.html
-├── css/
-│   └── style.css
-├── img/
-│   └── All images and assets
-└── README.md
+```bash
+git clone https://github.com/alkeenani/Food-Lover.git
+cd Food-Lover
 ```
 
----
+Open `index.html` in your browser, or serve the folder:
 
-## ▶️ How to Run the Project
+```bash
+python -m http.server 8000
+# then open http://localhost:8000
+```
 
-1. Download or clone the repository.
-2. Open `index.html` using any modern web browser.
-3. Explore the website across different screen sizes.
+## Project structure
 
----
+```text
+Food-Lover/
+├── index.html          # All page sections
+├── Css/
+│   ├── Style.css       # Main styles
+│   └── normalize.css   # CSS reset
+├── js/
+│   └── main.js         # Scroll-to-top button
+└── img/                # Food, offer, gallery and background images (WebP)
+```
 
-## 🎯 Project Purpose
+## What I learned
 
-This project was created to practice and demonstrate:
+- Designing a warm, image-led restaurant page with consistent spacing and typography
+- Building menu/offer card layouts that stay aligned across screen sizes with Grid
+- Small CSS interaction details — image zoom, card lift, smooth transitions — that make a static page feel alive
 
-* Building responsive layouts using CSS only
-* Using Flexbox and Grid in real-world layouts
-* Structuring large static websites
-* Writing clean, maintainable front-end code
+## Author
 
----
+**Mohamed Ebrahim** — MERN Stack / Front-End Developer
 
-## 👤 Author
-
-**Your Name**
-
----
-
-Made with ❤️ using HTML & CSS
+- Portfolio: https://my-portfolio-alkenani.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/mohamed-alkenani/
+- GitHub: [@alkeenani](https://github.com/alkeenani)
